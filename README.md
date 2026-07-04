@@ -57,4 +57,4 @@ jupyter notebook Customer_Segmentation_and_Retail_Sales_Analytics.ipynb
 
 ## License
 
-No license specified — all rights reserved by default.
+No license specified all rights reserved by default.
